@@ -1,0 +1,12 @@
+<RCC>
+    <qresource prefix="/">
+        <file>ico/1.png</file>
+        <file>ico/2.png</file>
+        <file>ico/3.png</file>
+        <file>ico/4.png</file>
+        <file>ico/5.png</file>
+        <file>ico/6.png</file>
+        <file>style/style.qss</file>
+        <file>ico/school.png</file>
+    </qresource>
+</RCC>

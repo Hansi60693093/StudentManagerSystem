@@ -3,6 +3,11 @@ project(project1_StudentManagerSystem LANGUAGES CXX)
 
 find_package(Qt6 6.5 REQUIRED COMPONENTS Core Widgets)
 
+set(CMAKE_AUTOMOC ON)
+set(CMAKE_AUTORCC ON)
+set(CMAKE_AUTOUIC ON)
+
+
 qt_standard_project_setup()
 
 qt_add_executable(project1_StudentManagerSystem
@@ -11,6 +16,7 @@ qt_add_executable(project1_StudentManagerSystem
     mainwindow.cpp
     mainwindow.h
     mainwindow.ui
+    res.qrc
 )
 
 target_link_libraries(project1_StudentManagerSystem

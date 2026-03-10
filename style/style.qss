@@ -1,0 +1,355 @@
+/* 全局基础样式 - 浅色主题核心 */
+QWidget {
+    font-family: "Roboto", "Segoe UI", "Microsoft YaHei", "sans-serif";
+    font-size: 12px;
+    color: #333333; /* 主文字色：深灰，保证可读性 */
+    background-color: #F5F7FA; /* 全局背景：浅灰蓝，护眼且不刺眼 */
+}
+
+/* 窗口标题栏 */
+QMainWindow::title {
+    background-color: #FFFFFF;
+    color: #333333;
+    padding: 6px;
+    border-bottom: 1px solid #E0E6ED;
+}
+
+/* -------------------------- 侧边栏工具按钮（导航核心） -------------------------- */
+QToolButton {
+    padding: 12px 8px;
+    border: none;
+    border-radius: 6px;
+    background-color: #FFFFFF; /* 按钮底色：纯白，与全局背景区分 */
+    color: #333333;
+    text-align: center;
+    min-width: 80px;
+    min-height: 80px;
+    border: 1px solid transparent; /* 占位边框，避免hover时抖动 */
+}
+
+/* hover态：浅蓝背景+深色文字，辨识度拉满 */
+QToolButton:hover {
+    background-color: #E8F4FD;
+    border-color: #B3D8FC;
+}
+
+/* 按下/选中态：深蓝背景+白字，明确当前激活项 */
+QToolButton:pressed, QToolButton:checked {
+    background-color: #2196F3;
+    color: #FFFFFF;
+    border-color: #1976D2;
+}
+
+/* -------------------------- 堆叠窗口与页面 -------------------------- */
+QStackedWidget {
+    background-color: #F5F7FA;
+    border: none;
+}
+
+QStackedWidget::page {
+    background-color: #FFFFFF; /* 页面底色：纯白，突出内容 */
+    padding: 20px;
+    border-radius: 8px;
+    margin: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.05); /* 轻微阴影，区分页面与全局背景 */
+}
+
+/* -------------------------- 普通按钮（操作核心） -------------------------- */
+QPushButton {
+    padding: 8px 16px;
+    border: none;
+    border-radius: 6px;
+    background-color: #2196F3; /* 主按钮：蓝色，醒目且不刺眼 */
+    color: #FFFFFF;
+    font-weight: 500;
+}
+
+QPushButton:hover {
+    background-color: #1976D2; /* 加深蓝色，明确hover反馈 */
+}
+
+QPushButton:pressed {
+    background-color: #1565C0; /* 进一步加深，明确按下反馈 */
+}
+
+QPushButton:disabled {
+    background-color: #E0E6ED; /* 浅灰，区分禁用态 */
+    color: #999999;
+}
+
+/* 次要按钮（如取消） */
+QPushButton#secondaryBtn {
+    background-color: #FFFFFF;
+    color: #333333;
+    border: 1px solid #E0E6ED;
+}
+
+QPushButton#secondaryBtn:hover {
+    background-color: #F5F7FA;
+    border-color: #B3D8FC;
+}
+
+/* -------------------------- 标签 -------------------------- */
+QLabel {
+    color: #333333;
+    background-color: transparent;
+}
+
+/* 标题标签：加大字号+加粗，区分层级 */
+QLabel#titleLabel {
+    font-size: 18px;
+    font-weight: bold;
+    color: #1A1A1A;
+    padding: 10px 0;
+    border-bottom: 1px solid #E0E6ED; /* 下划线，强化标题层级 */
+}
+
+/* 提示标签：浅灰文字，区分辅助信息 */
+QLabel#hintLabel {
+    color: #666666;
+    font-size: 11px;
+}
+
+/* 警告标签：橙色，醒目但不刺眼 */
+QLabel#warningLabel {
+    color: #FF9800;
+}
+
+/* 错误标签：红色，明确错误提示 */
+QLabel#errorLabel {
+    color: #F44336;
+}
+
+/* -------------------------- 表格（成绩展示核心） -------------------------- */
+QTableWidget {
+    background-color: #FFFFFF; /* 表格底色：纯白，突出内容 */
+    alternate-background-color: #F9FBFD; /* 隔行浅蓝，区分行，不刺眼 */
+    color: #333333;
+    border: 1px solid #E0E6ED; /* 边框：浅灰，明确表格边界 */
+    gridline-color: #E0E6ED; /* 网格线：浅灰，不干扰内容 */
+    border-radius: 6px;
+}
+
+QTableWidget::item {
+    padding: 10px 8px;
+    border: none;
+}
+
+/* 选中项：深蓝背景+白字，明确选中状态 */
+QTableWidget::item:selected {
+    background-color: #2196F3;
+    color: #FFFFFF;
+}
+
+/* hover项：浅蓝背景，不遮挡文字 */
+QTableWidget::item:hover {
+    background-color: #E8F4FD;
+}
+
+/* 表头：浅灰背景+加粗，区分表头与内容 */
+QHeaderView::section {
+    background-color: #F5F7FA;
+    color: #1A1A1A;
+    padding: 12px 8px;
+    border: none;
+    border-right: 1px solid #E0E6ED;
+    font-weight: 500;
+}
+
+QHeaderView::section:last {
+    border-right: none;
+}
+
+QHeaderView::section:hover {
+    background-color: #E8F4FD;
+}
+
+/* -------------------------- 输入框（数据录入核心） -------------------------- */
+QLineEdit, QTextEdit {
+    padding: 10px 8px;
+    border: 1px solid #E0E6ED; /* 边框：浅灰，明确输入框边界 */
+    border-radius: 6px;
+    background-color: #FFFFFF;
+    color: #333333;
+}
+
+/* 聚焦态：蓝色边框，明确当前输入项 */
+QLineEdit:focus, QTextEdit:focus {
+    border: 1px solid #2196F3;
+    outline: none; /* 去除系统默认outline */
+}
+
+/* 禁用态：浅灰背景+浅灰文字，区分不可输入 */
+QLineEdit:disabled, QTextEdit:disabled {
+    background-color: #F5F7FA;
+    color: #999999;
+}
+
+/* -------------------------- 下拉框 -------------------------- */
+QComboBox {
+    padding: 10px 8px;
+    border: 1px solid #E0E6ED;
+    border-radius: 6px;
+    background-color: #FFFFFF;
+    color: #333333;
+}
+
+QComboBox::drop-down {
+    subcontrol-origin: padding;
+    subcontrol-position: top right;
+    width: 30px;
+    border-left: 1px solid #E0E6ED; /* 分隔线，区分输入区与下拉按钮 */
+}
+
+QComboBox::down-arrow {
+    image: url(down_arrow_dark.png); /* 深色下拉箭头，适配浅色主题 */
+    width: 12px;
+    height: 12px;
+}
+
+QComboBox QAbstractItemView {
+    background-color: #FFFFFF;
+    color: #333333;
+    border: 1px solid #E0E6ED;
+    border-radius: 6px;
+    outline: none;
+}
+
+QComboBox QAbstractItemView::item {
+    padding: 10px 8px;
+}
+
+QComboBox QAbstractItemView::item:selected {
+    background-color: #E8F4FD; /* 浅蓝背景，不遮挡文字 */
+    color: #2196F3;
+}
+
+/* -------------------------- 滚动条 -------------------------- */
+QScrollBar:vertical {
+    background-color: #F5F7FA;
+    width: 10px;
+    margin: 0;
+}
+
+QScrollBar::handle:vertical {
+    background-color: #C0C8D0; /* 浅灰滚动条，不突兀 */
+    border-radius: 5px;
+    min-height: 20px;
+}
+
+QScrollBar::handle:vertical:hover {
+    background-color: #99A3AD; /* 加深，明确hover反馈 */
+}
+
+QScrollBar::add-line:vertical, QScrollBar::sub-line:vertical {
+    height: 0;
+}
+
+QScrollBar:horizontal {
+    background-color: #F5F7FA;
+    height: 10px;
+    margin: 0;
+}
+
+QScrollBar::handle:horizontal {
+    background-color: #C0C8D0;
+    border-radius: 5px;
+    min-width: 20px;
+}
+
+QScrollBar::handle:horizontal:hover {
+    background-color: #99A3AD;
+}
+
+QScrollBar::add-line:horizontal, QScrollBar::sub-line:horizontal {
+    width: 0;
+}
+
+/* -------------------------- 复选框 & 单选框 -------------------------- */
+QCheckBox, QRadioButton {
+    spacing: 8px;
+    color: #333333;
+}
+
+/* 复选框指示器：浅灰边框+纯白背景，明确边界 */
+QCheckBox::indicator {
+    width: 18px;
+    height: 18px;
+    border: 1px solid #E0E6ED;
+    border-radius: 4px;
+    background-color: #FFFFFF;
+}
+
+QCheckBox::indicator:checked {
+    background-color: #2196F3; /* 选中态：蓝色，明确反馈 */
+    image: url(check_white.png); /* 白色对勾，对比明显 */
+}
+
+/* 单选框指示器：圆形，区分复选框 */
+QRadioButton::indicator {
+    width: 18px;
+    height: 18px;
+    border: 1px solid #E0E6ED;
+    border-radius: 9px;
+    background-color: #FFFFFF;
+}
+
+QRadioButton::indicator:checked {
+    background-color: #2196F3;
+    border: 4px solid #FFFFFF; /* 白色内边，形成圆环效果，辨识度高 */
+}
+
+/* -------------------------- 进度条 -------------------------- */
+QProgressBar {
+    border: 1px solid #E0E6ED;
+    border-radius: 6px;
+    background-color: #F5F7FA;
+    text-align: center;
+    color: #333333;
+    height: 12px;
+}
+
+QProgressBar::chunk {
+    background-color: #4CAF50; /* 绿色进度条，区分操作状态 */
+    border-radius: 5px;
+}
+
+/* -------------------------- 菜单 -------------------------- */
+QMenu {
+    background-color: #FFFFFF;
+    color: #333333;
+    border: 1px solid #E0E6ED;
+    border-radius: 6px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1); /* 阴影，区分菜单与底层内容 */
+}
+
+QMenu::item {
+    padding: 8px 20px;
+}
+
+QMenu::item:selected {
+    background-color: #E8F4FD; /* 浅蓝背景，明确选中项 */
+    color: #2196F3;
+}
+
+QMenu::separator {
+    height: 1px;
+    background-color: #E0E6ED;
+    margin: 4px 0;
+}
+
+/* -------------------------- 对话框 -------------------------- */
+QDialog {
+    background-color: #F5F7FA;
+    border-radius: 8px;
+}
+
+QDialogButtonBox {
+    button-layout: QDialogButtonBox::AcceptReject;
+    padding: 10px;
+    border-top: 1px solid #E0E6ED; /* 分隔线，区分按钮区与内容区 */
+}
+
+QDialogButtonBox QPushButton {
+    min-width: 80px;
+}
