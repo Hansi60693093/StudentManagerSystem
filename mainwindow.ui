@@ -6,8 +6,8 @@
    <rect>
     <x>0</x>
     <y>0</y>
-    <width>620</width>
-    <height>478</height>
+    <width>1034</width>
+    <height>670</height>
    </rect>
   </property>
   <property name="windowTitle">
@@ -241,23 +241,9 @@ QLabel {
 }</string>
       </property>
       <property name="currentIndex">
-       <number>2</number>
+       <number>0</number>
       </property>
-      <widget class="QWidget" name="page_StudentInfo">
-       <widget class="QPushButton" name="pushButton_5">
-        <property name="geometry">
-         <rect>
-          <x>180</x>
-          <y>190</y>
-          <width>80</width>
-          <height>18</height>
-         </rect>
-        </property>
-        <property name="text">
-         <string>0</string>
-        </property>
-       </widget>
-      </widget>
+      <widget class="StudentInfoWidget" name="page_StudentInfo"/>
       <widget class="QWidget" name="page_Schedule">
        <widget class="QPushButton" name="pushButton_4">
         <property name="geometry">
@@ -324,6 +310,14 @@ QLabel {
   </widget>
   <widget class="QStatusBar" name="statusbar"/>
  </widget>
+ <customwidgets>
+  <customwidget>
+   <class>StudentInfoWidget</class>
+   <extends>QWidget</extends>
+   <header location="global">studentinfowidget.h</header>
+   <container>1</container>
+  </customwidget>
+ </customwidgets>
  <resources>
   <include location="res.qrc"/>
  </resources>

@@ -8,5 +8,15 @@
         <file>ico/6.png</file>
         <file>style/style.qss</file>
         <file>ico/school.png</file>
+        <file>ico/student4.png</file>
+        <file>ico/student5.png</file>
+        <file>ico/student6.png</file>
+        <file>ico/student7.png</file>
+        <file>ico/student8.png</file>
+        <file>ico/student9.png</file>
+        <file>ico/student10.png</file>
+        <file>ico/student1.png</file>
+        <file>ico/student2.png</file>
+        <file>ico/student3.png</file>
     </qresource>
 </RCC>
