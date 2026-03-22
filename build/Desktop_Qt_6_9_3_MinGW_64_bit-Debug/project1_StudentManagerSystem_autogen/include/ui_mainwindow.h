@@ -21,6 +21,8 @@
 #include <QtWidgets/QToolButton>
 #include <QtWidgets/QVBoxLayout>
 #include <QtWidgets/QWidget>
+#include <financialwidget.h>
+#include <schedulewidget.h>
 #include <studentinfowidget.h>
 
 QT_BEGIN_NAMESPACE
@@ -40,10 +42,8 @@ public:
     QSpacerItem *verticalSpacer;
     QStackedWidget *stackedWidget;
     StudentInfoWidget *page_StudentInfo;
-    QWidget *page_Schedule;
-    QPushButton *pushButton_4;
-    QWidget *page_Finance;
-    QPushButton *pushButton_3;
+    ScheduleWidget *page_Schedule;
+    FinancialWidget *page_Finance;
     QWidget *page_Honour;
     QPushButton *pushButton_2;
     QWidget *page_SysSetting;
@@ -172,17 +172,11 @@ public:
         page_StudentInfo = new StudentInfoWidget();
         page_StudentInfo->setObjectName("page_StudentInfo");
         stackedWidget->addWidget(page_StudentInfo);
-        page_Schedule = new QWidget();
+        page_Schedule = new ScheduleWidget();
         page_Schedule->setObjectName("page_Schedule");
-        pushButton_4 = new QPushButton(page_Schedule);
-        pushButton_4->setObjectName("pushButton_4");
-        pushButton_4->setGeometry(QRect(190, 230, 80, 18));
         stackedWidget->addWidget(page_Schedule);
-        page_Finance = new QWidget();
+        page_Finance = new FinancialWidget();
         page_Finance->setObjectName("page_Finance");
-        pushButton_3 = new QPushButton(page_Finance);
-        pushButton_3->setObjectName("pushButton_3");
-        pushButton_3->setGeometry(QRect(200, 210, 80, 18));
         stackedWidget->addWidget(page_Finance);
         page_Honour = new QWidget();
         page_Honour->setObjectName("page_Honour");
@@ -206,7 +200,7 @@ public:
 
         retranslateUi(MainWindow);
 
-        stackedWidget->setCurrentIndex(0);
+        stackedWidget->setCurrentIndex(2);
 
 
         QMetaObject::connectSlotsByName(MainWindow);
@@ -220,8 +214,6 @@ public:
         btnFinance->setText(QCoreApplication::translate("MainWindow", "\350\264\242\345\212\241", nullptr));
         btnHonour->setText(QCoreApplication::translate("MainWindow", "\350\215\243\350\252\211\345\242\231", nullptr));
         btnSysSetting->setText(QCoreApplication::translate("MainWindow", "\347\263\273\347\273\237\350\256\276\347\275\256", nullptr));
-        pushButton_4->setText(QCoreApplication::translate("MainWindow", "1", nullptr));
-        pushButton_3->setText(QCoreApplication::translate("MainWindow", "2", nullptr));
         pushButton_2->setText(QCoreApplication::translate("MainWindow", "3", nullptr));
         pushButton->setText(QCoreApplication::translate("MainWindow", "4", nullptr));
     } // retranslateUi

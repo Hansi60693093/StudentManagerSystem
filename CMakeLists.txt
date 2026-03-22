@@ -8,7 +8,7 @@ set(CMAKE_AUTOUIC ON)
 set(CMAKE_CXX_STANDARD 17)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
 
-find_package(Qt6 6.5 REQUIRED COMPONENTS Core Widgets Sql)
+find_package(Qt6 6.5 REQUIRED COMPONENTS Core Widgets Sql Charts)
 
 
 qt_standard_project_setup()
@@ -23,6 +23,9 @@ qt_add_executable(project1_StudentManagerSystem
     databasemanager.h databasemanager.cpp
     studentinfowidget.h studentinfowidget.cpp studentinfowidget.ui
     tableDelegates.h
+    README.md
+    schedulewidget.h schedulewidget.cpp schedulewidget.ui
+    financialwidget.h financialwidget.cpp financialwidget.ui
 )
 
 target_link_libraries(project1_StudentManagerSystem
@@ -30,6 +33,7 @@ target_link_libraries(project1_StudentManagerSystem
         Qt::Core
         Qt::Widgets
         Qt::Sql
+        Qt6::Charts
 )
 
 include(GNUInstallDirs)
