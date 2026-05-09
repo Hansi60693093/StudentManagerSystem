@@ -19,5 +19,7 @@
         <file>ico/student2.png</file>
         <file>ico/student3.png</file>
         <file>ico/example1.png</file>
+        <file>ico/certificate1.png</file>
+        <file>ico/certificate2.png</file>
     </qresource>
 </RCC>

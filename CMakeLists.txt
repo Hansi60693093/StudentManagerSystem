@@ -10,7 +10,6 @@ set(CMAKE_CXX_STANDARD_REQUIRED ON)
 
 find_package(Qt6 6.5 REQUIRED COMPONENTS Core Widgets Sql Charts)
 
-
 qt_standard_project_setup()
 
 qt_add_executable(project1_StudentManagerSystem
@@ -26,13 +25,17 @@ qt_add_executable(project1_StudentManagerSystem
     README.md
     schedulewidget.h schedulewidget.cpp schedulewidget.ui
     financialwidget.h financialwidget.cpp financialwidget.ui
+    honorwallwidget.h honorwallwidget.cpp honorwallwidget.ui
+    settings.h settings.cpp
+    logindialog.h logindialog.cpp logindialog.ui
+    systemsettingswidget.h systemsettingswidget.cpp systemsettingswidget.ui
 )
 
 target_link_libraries(project1_StudentManagerSystem
     PRIVATE
-        Qt::Core
-        Qt::Widgets
-        Qt::Sql
+        Qt6::Core
+        Qt6::Widgets
+        Qt6::Sql
         Qt6::Charts
 )
 

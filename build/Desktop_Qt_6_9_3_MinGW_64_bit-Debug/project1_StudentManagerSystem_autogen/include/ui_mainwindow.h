@@ -14,7 +14,6 @@
 #include <QtWidgets/QApplication>
 #include <QtWidgets/QHBoxLayout>
 #include <QtWidgets/QMainWindow>
-#include <QtWidgets/QPushButton>
 #include <QtWidgets/QSpacerItem>
 #include <QtWidgets/QStackedWidget>
 #include <QtWidgets/QStatusBar>
@@ -22,8 +21,10 @@
 #include <QtWidgets/QVBoxLayout>
 #include <QtWidgets/QWidget>
 #include <financialwidget.h>
+#include <honorwallwidget.h>
 #include <schedulewidget.h>
 #include <studentinfowidget.h>
+#include <systemsettingswidget.h>
 
 QT_BEGIN_NAMESPACE
 
@@ -44,10 +45,8 @@ public:
     StudentInfoWidget *page_StudentInfo;
     ScheduleWidget *page_Schedule;
     FinancialWidget *page_Finance;
-    QWidget *page_Honour;
-    QPushButton *pushButton_2;
-    QWidget *page_SysSetting;
-    QPushButton *pushButton;
+    HonorWallWidget *page_Honour;
+    SystemSettingsWidget *page_SysSetting;
     QStatusBar *statusbar;
 
     void setupUi(QMainWindow *MainWindow)
@@ -178,17 +177,11 @@ public:
         page_Finance = new FinancialWidget();
         page_Finance->setObjectName("page_Finance");
         stackedWidget->addWidget(page_Finance);
-        page_Honour = new QWidget();
+        page_Honour = new HonorWallWidget();
         page_Honour->setObjectName("page_Honour");
-        pushButton_2 = new QPushButton(page_Honour);
-        pushButton_2->setObjectName("pushButton_2");
-        pushButton_2->setGeometry(QRect(180, 210, 80, 18));
         stackedWidget->addWidget(page_Honour);
-        page_SysSetting = new QWidget();
+        page_SysSetting = new SystemSettingsWidget();
         page_SysSetting->setObjectName("page_SysSetting");
-        pushButton = new QPushButton(page_SysSetting);
-        pushButton->setObjectName("pushButton");
-        pushButton->setGeometry(QRect(150, 190, 80, 18));
         stackedWidget->addWidget(page_SysSetting);
 
         horizontalLayout->addWidget(stackedWidget);
@@ -200,7 +193,7 @@ public:
 
         retranslateUi(MainWindow);
 
-        stackedWidget->setCurrentIndex(2);
+        stackedWidget->setCurrentIndex(4);
 
 
         QMetaObject::connectSlotsByName(MainWindow);
@@ -214,8 +207,6 @@ public:
         btnFinance->setText(QCoreApplication::translate("MainWindow", "\350\264\242\345\212\241", nullptr));
         btnHonour->setText(QCoreApplication::translate("MainWindow", "\350\215\243\350\252\211\345\242\231", nullptr));
         btnSysSetting->setText(QCoreApplication::translate("MainWindow", "\347\263\273\347\273\237\350\256\276\347\275\256", nullptr));
-        pushButton_2->setText(QCoreApplication::translate("MainWindow", "3", nullptr));
-        pushButton->setText(QCoreApplication::translate("MainWindow", "4", nullptr));
     } // retranslateUi
 
 };
